@@ -1,0 +1,18 @@
+current directory: /home/pawel4449/micro-reddit/vendor/bundle/ruby/3.3.0/gems/bindex-0.8.1/ext/skiptrace
+/home/pawel4449/.rbenv/versions/3.3.5/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/pawel4449/micro-reddit/vendor/bundle/ruby/3.3.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260522-9709-pui404 sitelibdir\=./.gem.20260522-9709-pui404 clean
+
+current directory: /home/pawel4449/micro-reddit/vendor/bundle/ruby/3.3.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260522-9709-pui404 sitelibdir\=./.gem.20260522-9709-pui404
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/pawel4449/micro-reddit/vendor/bundle/ruby/3.3.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260522-9709-pui404 sitelibdir\=./.gem.20260522-9709-pui404 install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20260522-9709-pui404/skiptrace/internal
+
+current directory: /home/pawel4449/micro-reddit/vendor/bundle/ruby/3.3.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260522-9709-pui404 sitelibdir\=./.gem.20260522-9709-pui404 clean
